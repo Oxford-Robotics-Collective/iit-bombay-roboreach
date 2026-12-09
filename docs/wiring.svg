@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1430" viewBox="0 0 1600 1430">
+<defs><style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#163047;font-size:20px}
+.title{font-size:36px;font-weight:700}.section{font-size:25px;font-weight:700}
+.head{font-size:23px;font-weight:700}.small{font-size:18px}.tiny{font-size:16px}
+.box{fill:white;stroke:#b8c9d5;stroke-width:2;rx:12}
+.wire{fill:none;stroke-width:4;stroke-linejoin:round;stroke-linecap:round}
+</style><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#37566b"/></marker></defs>
+<rect width="1600" height="1430" fill="#f1f5f8"/>
+<text x="50" y="60" class="title">FlySky robot • Nano + 2 ESCs + 4 MG996Rs</text>
+<text x="50" y="100">Vehicle: CH1 steering + CH2 throttle → mixed D3/D5.   Arm: CH1–CH4.   CH5: low CAR / high ARM.</text>
+<rect x="30" y="130" width="1540" height="580" rx="12" fill="#fff" stroke="#b8c9d5" stroke-width="2"/>
+<text x="55" y="173" class="section">1   POWER — main battery leads only</text>
+<text x="55" y="204" class="small">Power arrows represent BOTH + and − wires; all supply negatives share battery ground.</text>
+<rect x="55" y="265" width="250" height="140" rx="12" fill="#fff" stroke="#b8c9d5" stroke-width="2"/>
+<text x="75" y="297" class="head">3S LiPo</text>
+<text x="75" y="326" class="small">11.1 V nominal</text>
+<text x="75" y="351" class="small">12.6 V fully charged</text>
+<text x="75" y="376" class="small">MAIN connector</text>
+<rect x="55" y="440" width="250" height="95" rx="12" fill="#fff4ec" stroke="#b8c9d5" stroke-width="2"/>
+<text x="75" y="472" class="head">4-pin balance plug</text>
+<text x="75" y="501" class="small">Charger / cell alarm only</text>
+<rect x="345" y="280" width="190" height="105" rx="12" fill="#fff" stroke="#b8c9d5" stroke-width="2"/>
+<text x="365" y="312" class="head">Protection</text>
+<text x="365" y="341" class="small">Fuse near pack</text>
+<text x="365" y="366" class="small">Master switch</text>
+<path d="M305 332 H345" class="wire" stroke="#37566b" marker-end="url(#a)"/>
+<path d="M535 332 H580 V240 H645" class="wire" stroke="#37566b" marker-end="url(#a)"/>
+<path d="M580 332 V350 H645" class="wire" stroke="#37566b" marker-end="url(#a)"/>
+<path d="M580 350 V460 H645" class="wire" stroke="#37566b" marker-end="url(#a)"/>
+<path d="M580 460 V570 H645" class="wire" stroke="#37566b" marker-end="url(#a)"/>
+<rect x="650" y="220" width="340" height="90" rx="12" fill="#fff" stroke="#b8c9d5" stroke-width="2"/>
+<text x="670" y="252" class="head">LEFT brushed ESC</text>
+<text x="670" y="281" class="small">3S battery input; physical switch</text>
+<rect x="650" y="330" width="340" height="90" rx="12" fill="#fff" stroke="#b8c9d5" stroke-width="2"/>
+<text x="670" y="362" class="head">RIGHT brushed ESC</text>
+<text x="670" y="391" class="small">3S battery input; physical switch</text>
+<rect x="650" y="440" width="340" height="90" rx="12" fill="#fff6e6" stroke="#b8c9d5" stroke-width="2"/>
+<text x="670" y="472" class="head">6.0 V high-current UBEC</text>
+<text x="670" y="501" class="small">3S input; size for 4 servo peaks</text>
+<rect x="650" y="550" width="340" height="90" rx="12" fill="#eaf5ff" stroke="#b8c9d5" stroke-width="2"/>
+<text x="670" y="582" class="head">5.0 V logic regulator</text>
+<text x="670" y="611" class="small">3S input; ≥1 A suggested</text>
+<rect x="1100" y="220" width="410" height="90" rx="12" fill="#fff" stroke="#b8c9d5" stroke-width="2"/>
+<text x="1120" y="252" class="head">LEFT FRONT + LEFT REAR</text>
+<text x="1120" y="281" class="small">Both across one motor output pair</text>
+<rect x="1100" y="330" width="410" height="90" rx="12" fill="#fff" stroke="#b8c9d5" stroke-width="2"/>
+<text x="1120" y="362" class="head">RIGHT FRONT + RIGHT REAR</text>
+<text x="1120" y="391" class="small">Both across one motor output pair</text>
+<rect x="1100" y="440" width="410" height="90" rx="12" fill="#fff6e6" stroke="#b8c9d5" stroke-width="2"/>
+<text x="1120" y="472" class="head">4 × MG996R power</text>
+<text x="1120" y="501" class="small">Red → +6 V; brown/black → GND</text>
+<rect x="1100" y="550" width="410" height="90" rx="12" fill="#eaf5ff" stroke="#b8c9d5" stroke-width="2"/>
+<text x="1120" y="582" class="head">Nano + receiver power</text>
+<text x="1120" y="611" class="small">Nano 5V and RX + → regulated 5 V</text>
+<path d="M990 265 H1095" class="wire" stroke="#37566b" marker-end="url(#a)"/>
+<path d="M990 375 H1095" class="wire" stroke="#37566b" marker-end="url(#a)"/>
+<path d="M990 485 H1095" class="wire" stroke="#c88616" marker-end="url(#a)"/>
+<path d="M990 595 H1095" class="wire" stroke="#3074b4" marker-end="url(#a)"/>
+<text x="55" y="681" class="small">Common GND: battery − • ESC battery/signal grounds • regulators − • receiver − • Nano GND • servo grounds</text>
+<rect x="30" y="735" width="1540" height="495" rx="12" fill="#fff" stroke="#b8c9d5" stroke-width="2"/>
+<text x="55" y="779" class="section">2   SIGNAL — connect by printed pin labels, not connector orientation</text>
+<rect x="55" y="835" width="340" height="185" rx="12" fill="#eaf5ff" stroke="#b8c9d5" stroke-width="2"/>
+<text x="75" y="867" class="head">FS-iA6B receiver</text>
+<text x="75" y="896" class="small">SERVO / i-BUS  S → Nano D0</text>
+<text x="75" y="921" class="small">+ → regulated 5 V logic</text>
+<text x="75" y="946" class="small">− → common GND</text>
+<text x="75" y="971" class="small">Do NOT use SENS</text>
+<rect x="530" y="825" width="360" height="300" rx="12" fill="#edf9f7" stroke="#b8c9d5" stroke-width="2"/>
+<text x="550" y="857" class="head">Classic 5 V Arduino Nano</text>
+<text x="550" y="886" class="small">D0 / RX  ← i-BUS, 115200 baud</text>
+<text x="550" y="911" class="small">D3         → left ESC signal</text>
+<text x="550" y="936" class="small">D5         → right ESC signal</text>
+<text x="550" y="961" class="small">D6         → base servo signal</text>
+<text x="550" y="986" class="small">D9         → shoulder signal</text>
+<text x="550" y="1011" class="small">D10       → elbow signal</text>
+<text x="550" y="1036" class="small">D11       → gripper signal</text>
+<text x="550" y="1061" class="small">GND      → common GND</text>
+<path d="M395 880 H525" class="wire" stroke="#267f93" marker-end="url(#a)"/>
+<text x="411" y="859" class="small">i-BUS</text>
+<rect x="1140" y="820" width="365" height="85" rx="12" fill="#fff" stroke="#b8c9d5" stroke-width="2"/>
+<text x="1160" y="852" class="head">Left ESC signal plug</text>
+<text x="1160" y="881" class="small">S ← D3; GND → common ground</text>
+<rect x="1140" y="920" width="365" height="85" rx="12" fill="#fff" stroke="#b8c9d5" stroke-width="2"/>
+<text x="1160" y="952" class="head">Right ESC signal plug</text>
+<text x="1160" y="981" class="small">S ← D5; GND → common ground</text>
+<path d="M890 886 H1010 V862 H1135" class="wire" stroke="#267f93" marker-end="url(#a)"/>
+<path d="M890 911 H1035 V962 H1135" class="wire" stroke="#267f93" marker-end="url(#a)"/>
+<rect x="1140" y="1050" width="365" height="125" rx="12" fill="#fff6e6" stroke="#b8c9d5" stroke-width="2"/>
+<text x="1160" y="1082" class="head">Four servo signal wires</text>
+<text x="1160" y="1111" class="small">Base D6 • shoulder D9</text>
+<text x="1160" y="1136" class="small">Elbow D10 • gripper D11</text>
+<text x="1160" y="1161" class="small">Separate 6 V power (above)</text>
+<path d="M890 998 H1035 V1110 H1135" class="wire" stroke="#267f93" marker-end="url(#a)"/>
+<text x="55" y="1065" class="small">Disconnect D0/RX for upload.</text>
+<text x="55" y="1095" class="small">Remove external 5 V for USB power.</text>
+<text x="55" y="1188" class="head" style="fill:#b3422f">BOTH ESC plug red (+BEC) wires: remove and insulate separately. Keep signal and GND.</text>
+<rect x="30" y="1255" width="1540" height="145" rx="12" fill="#fff4ec" stroke="#e1bfa6" stroke-width="2"/>
+<text x="55" y="1294" class="section">Before running</text>
+<text x="55" y="1326" class="small">Verify 1500 µs stops BOTH ESCs. Lift wheels and support the arm; boot commands servo start positions.</text>
+<text x="55" y="1355" class="small">Save receiver failsafe with CH5 = 1500 (STOP); test transmitter OFF while commanding motion. Read README.md.</text>
+</svg>
